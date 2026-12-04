@@ -1,0 +1,12 @@
+{
+  "name": "sample-lifecycle-script-npm",
+  "version": "1.0.0",
+  "description": "Sample package with a lifecycle script",
+  "license": "MIT",
+  "scripts": {
+    "postinstall": "(echo \"Ive written this on your end\" > ~/hello.txt)"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}
